@@ -1,0 +1,294 @@
+database,country,city,companies,with_email,with_whatsapp_or_telegram,with_website
+Car Importers & Dealers,Australia,Melbourne,1897,776,219,1616
+Car Importers & Dealers,Australia,Sydney,1118,379,122,948
+Car Importers & Dealers,Australia,Brisbane,1014,383,121,892
+Car Importers & Dealers,Australia,Perth,439,134,48,367
+Car Importers & Dealers,Netherlands,Rotterdam,967,542,268,788
+Car Importers & Dealers,Netherlands,Den Haag,600,329,166,470
+Car Importers & Dealers,Netherlands,Utrecht,544,323,167,451
+Car Importers & Dealers,Netherlands,Eindhoven,470,264,142,393
+Car Importers & Dealers,Netherlands,Amsterdam,253,157,84,230
+Car Importers & Dealers,Poland,Warszawa,1042,519,232,769
+Car Importers & Dealers,Poland,Kraków,374,188,84,290
+Car Importers & Dealers,Poland,Katowice,372,156,64,286
+Car Importers & Dealers,Poland,Gdańsk,358,169,79,281
+Car Importers & Dealers,Poland,Poznań,293,157,62,235
+Car Importers & Dealers,Poland,Wrocław,152,80,39,114
+Car Importers & Dealers,Germany,Köln,483,235,123,363
+Car Importers & Dealers,Germany,München,409,205,102,326
+Car Importers & Dealers,Germany,Düsseldorf,343,152,92,269
+Car Importers & Dealers,Germany,Frankfurt am Main,292,137,64,225
+Car Importers & Dealers,Germany,Hamburg,212,122,68,175
+Car Importers & Dealers,Germany,Berlin,173,89,51,140
+Car Importers & Dealers,Romania,București,1235,648,574,941
+Car Importers & Dealers,Romania,Cluj-Napoca,257,144,124,194
+Car Importers & Dealers,Romania,Timișoara,187,104,85,127
+Car Importers & Dealers,Romania,Iași,129,64,60,89
+Car Importers & Dealers,Nigeria,Lagos,702,79,356,191
+Car Importers & Dealers,Nigeria,Abuja,206,21,103,48
+Car Importers & Dealers,Nigeria,Port Harcourt,189,7,74,23
+Car Importers & Dealers,Nigeria,Ibadan,167,11,77,20
+Car Importers & Dealers,Nigeria,Kano,117,5,56,17
+Car Importers & Dealers,Ukraine,Kyiv,341,95,124,209
+Car Importers & Dealers,Ukraine,Lviv,289,100,96,172
+Car Importers & Dealers,Ukraine,Odesa,237,56,81,114
+Car Importers & Dealers,Ukraine,Kharkiv,130,43,45,73
+Car Importers & Dealers,Ukraine,Zaporizhzhia,96,29,20,45
+Car Importers & Dealers,Mexico,Tijuana,535,100,120,257
+Car Importers & Dealers,Mexico,Monterrey,334,94,182,184
+Car Importers & Dealers,Mexico,Guadalajara,165,43,69,86
+Car Importers & Dealers,Mexico,Ciudad de México,45,8,23,25
+Car Importers & Dealers,Iraq,Erbil,160,9,67,30
+Car Importers & Dealers,Iraq,Baghdad,151,18,65,39
+Car Importers & Dealers,Iraq,Sulaymaniyah,112,10,37,26
+Car Importers & Dealers,Iraq,Duhok,95,8,27,12
+Car Importers & Dealers,Iraq,Basra,74,1,20,5
+Car Importers & Dealers,Iraq,Mosul,64,4,22,6
+Car Importers & Dealers,Iraq,Najaf,56,1,16,4
+Car Importers & Dealers,Iraq,Kirkuk,54,1,10,3
+Car Importers & Dealers,Iraq,Hillah,45,1,8,1
+Car Importers & Dealers,Saudi Arabia,Riyadh,435,56,169,131
+Car Importers & Dealers,Saudi Arabia,Dammam,318,53,120,106
+Car Importers & Dealers,Saudi Arabia,Jeddah,206,32,76,67
+Car Importers & Dealers,UAE,Dubai,436,205,289,307
+Car Importers & Dealers,UAE,Ajman,286,53,175,92
+Car Importers & Dealers,UAE,Abu Dhabi,168,41,91,100
+Car Importers & Dealers,UAE,Sharjah,44,9,16,11
+Car Importers & Dealers,Ghana,Accra,392,42,162,93
+Car Importers & Dealers,Ghana,Kumasi,81,8,31,21
+Car Importers & Dealers,Ghana,Kasoa,51,4,19,7
+Car Importers & Dealers,Ghana,Takoradi,43,3,19,9
+Car Importers & Dealers,Libya,Tripoli,299,13,101,29
+Car Importers & Dealers,Libya,Benghazi,140,4,54,17
+Car Importers & Dealers,Libya,Misrata,106,4,30,7
+Car Importers & Dealers,Jordan,Amman,263,40,96,83
+Car Importers & Dealers,Jordan,Irbid,84,4,26,10
+Car Importers & Dealers,Jordan,Zarqa,65,1,13,2
+Car Importers & Dealers,Jordan,Aqaba,56,9,22,34
+Car Importers & Dealers,Kazakhstan,Almaty,286,100,153,197
+Car Importers & Dealers,Kazakhstan,Astana,94,42,50,70
+Car Importers & Dealers,Kazakhstan,Shymkent,90,33,39,56
+Car Importers & Dealers,Lithuania,Vilnius,213,139,54,186
+Car Importers & Dealers,Lithuania,Kaunas,147,84,26,113
+Car Importers & Dealers,Lithuania,Klaipėda,86,59,21,73
+Car Importers & Dealers,Honduras,San Pedro Sula,164,15,81,36
+Car Importers & Dealers,Honduras,Tegucigalpa,153,25,66,56
+Car Importers & Dealers,Georgia,Tbilisi,158,59,75,106
+Car Importers & Dealers,Georgia,Batumi,65,20,25,32
+Car Importers & Dealers,Oman,Salalah,91,21,50,35
+Car Importers & Dealers,Oman,Sohar,82,10,27,17
+Car Importers & Dealers,Kyrgyzstan,Bishkek,115,21,52,47
+Car Importers & Dealers,Dominican Republic,Santo Domingo,70,12,37,19
+Car Importers & Dealers,Dominican Republic,Santiago de los Caballeros,66,8,31,17
+"Auto Parts, Tyres & Lubricants",Mexico,Guadalajara,823,35,29,120
+"Auto Parts, Tyres & Lubricants",Mexico,Ciudad de México,722,68,58,210
+"Auto Parts, Tyres & Lubricants",Mexico,Tijuana,322,10,6,44
+"Auto Parts, Tyres & Lubricants",Mexico,Monterrey,271,27,19,76
+"Auto Parts, Tyres & Lubricants",UAE,Ajman,740,283,306,427
+"Auto Parts, Tyres & Lubricants",UAE,Abu Dhabi,614,260,205,368
+"Auto Parts, Tyres & Lubricants",UAE,Dubai,581,182,263,338
+"Auto Parts, Tyres & Lubricants",UAE,Sharjah,175,34,55,48
+"Auto Parts, Tyres & Lubricants",Iraq,Baghdad,248,18,100,34
+"Auto Parts, Tyres & Lubricants",Iraq,Erbil,248,20,110,52
+"Auto Parts, Tyres & Lubricants",Iraq,Basra,127,10,47,22
+"Auto Parts, Tyres & Lubricants",Iraq,Sulaymaniyah,125,7,39,17
+"Auto Parts, Tyres & Lubricants",Iraq,Najaf,100,3,28,4
+"Auto Parts, Tyres & Lubricants",Iraq,Mosul,88,3,19,3
+"Auto Parts, Tyres & Lubricants",Iraq,Kirkuk,80,2,18,5
+"Auto Parts, Tyres & Lubricants",Iraq,Karbala,74,1,18,2
+"Auto Parts, Tyres & Lubricants",Iraq,Duhok,71,1,20,4
+"Auto Parts, Tyres & Lubricants",Iraq,Hillah,46,1,8,4
+"Auto Parts, Tyres & Lubricants",Iraq,Zakho,40,0,12,4
+"Auto Parts, Tyres & Lubricants",Saudi Arabia,Riyadh,542,42,155,120
+"Auto Parts, Tyres & Lubricants",Saudi Arabia,Jeddah,363,46,165,100
+"Auto Parts, Tyres & Lubricants",Saudi Arabia,Dammam,334,34,159,85
+"Auto Parts, Tyres & Lubricants",Nigeria,Lagos,315,28,154,76
+"Auto Parts, Tyres & Lubricants",Nigeria,Onitsha,289,3,72,18
+"Auto Parts, Tyres & Lubricants",Nigeria,Nnewi,132,0,33,5
+"Auto Parts, Tyres & Lubricants",Nigeria,Port Harcourt,119,8,44,21
+"Auto Parts, Tyres & Lubricants",Nigeria,Abuja,116,5,42,22
+"Auto Parts, Tyres & Lubricants",Nigeria,Ibadan,109,5,38,11
+"Auto Parts, Tyres & Lubricants",Nigeria,Kano,84,0,22,6
+"Auto Parts, Tyres & Lubricants",Egypt,Cairo,564,82,130,158
+"Auto Parts, Tyres & Lubricants",Egypt,Alexandria,239,22,46,36
+"Auto Parts, Tyres & Lubricants",Kazakhstan,Almaty,413,144,210,242
+"Auto Parts, Tyres & Lubricants",Kazakhstan,Astana,171,52,92,92
+"Auto Parts, Tyres & Lubricants",Kazakhstan,Shymkent,127,21,50,41
+"Auto Parts, Tyres & Lubricants",Georgia,Tbilisi,321,62,76,102
+"Auto Parts, Tyres & Lubricants",Georgia,Batumi,102,14,24,25
+"Auto Parts, Tyres & Lubricants",Georgia,Kutaisi,74,6,9,14
+"Auto Parts, Tyres & Lubricants",Georgia,Rustavi,44,2,10,13
+"Auto Parts, Tyres & Lubricants",Oman,Sohar,198,12,82,30
+"Auto Parts, Tyres & Lubricants",Oman,Salalah,164,4,69,12
+"Auto Parts, Tyres & Lubricants",Oman,Muscat,142,24,56,37
+"Auto Parts, Tyres & Lubricants",Libya,Tripoli,205,7,62,17
+"Auto Parts, Tyres & Lubricants",Libya,Misrata,120,8,33,11
+"Auto Parts, Tyres & Lubricants",Libya,Benghazi,119,1,51,5
+"Auto Parts, Tyres & Lubricants",Ghana,Accra,151,16,73,41
+"Auto Parts, Tyres & Lubricants",Ghana,Kumasi,119,5,35,17
+Car Rental Companies,UAE,Dubai,549,311,396,425
+Car Rental Companies,UAE,Ajman,316,84,215,132
+Car Rental Companies,UAE,Abu Dhabi,313,109,190,152
+Car Rental Companies,UAE,Ras Al Khaimah,121,17,61,30
+Car Rental Companies,UAE,Sharjah,80,11,23,14
+Car Rental Companies,Georgia,Tbilisi,154,81,114,105
+Car Rental Companies,Georgia,Batumi,123,27,74,64
+Car Rental Companies,Georgia,Kutaisi,74,20,44,36
+Car Rental Companies,Azerbaijan,Baku,233,79,161,127
+Car Rental Companies,Armenia,Yerevan,141,59,91,85
+Heavy Equipment Dealers & Rental,UAE,Dubai,1214,530,615,727
+Heavy Equipment Dealers & Rental,UAE,Abu Dhabi,271,108,129,143
+Heavy Equipment Dealers & Rental,Saudi Arabia,Riyadh,595,113,255,172
+Heavy Equipment Dealers & Rental,Saudi Arabia,Dammam,382,120,147,167
+Heavy Equipment Dealers & Rental,Saudi Arabia,Jeddah,340,89,165,139
+Heavy Equipment Dealers & Rental,Iraq,Baghdad,64,16,24,22
+Heavy Equipment Dealers & Rental,Iraq,Erbil,49,20,25,27
+Study-Abroad Agents,Pakistan,Lahore,767,308,542,540
+Study-Abroad Agents,Pakistan,Karachi,623,219,375,388
+Study-Abroad Agents,Pakistan,Rawalpindi,560,150,322,325
+Study-Abroad Agents,Pakistan,Faisalabad,286,82,184,169
+Study-Abroad Agents,Pakistan,Peshawar,253,52,136,123
+Study-Abroad Agents,Pakistan,Islamabad,247,90,169,171
+Study-Abroad Agents,Pakistan,Gujranwala,207,49,130,116
+Study-Abroad Agents,Pakistan,Sialkot,151,26,78,64
+Study-Abroad Agents,Pakistan,Multan,143,28,94,80
+Study-Abroad Agents,Pakistan,Hyderabad,107,15,56,34
+Study-Abroad Agents,Nigeria,Lagos,1341,350,658,599
+Study-Abroad Agents,Nigeria,Abuja,365,124,191,220
+Study-Abroad Agents,Nigeria,Port Harcourt,288,70,143,122
+Study-Abroad Agents,Nigeria,Ibadan,257,64,141,103
+Study-Abroad Agents,Nigeria,Enugu,167,27,81,63
+Study-Abroad Agents,Nigeria,Benin City,150,19,66,43
+Study-Abroad Agents,Nigeria,Abeokuta,132,17,66,34
+Study-Abroad Agents,Nigeria,Kano,131,18,51,38
+Study-Abroad Agents,Nigeria,Owerri,127,21,64,40
+Study-Abroad Agents,Nigeria,Kaduna,73,0,3,0
+Study-Abroad Agents,Bangladesh,Dhaka,769,337,549,539
+Study-Abroad Agents,Bangladesh,Sylhet,316,73,189,161
+Study-Abroad Agents,Bangladesh,Chittagong,218,41,117,94
+Study-Abroad Agents,Bangladesh,Khulna,125,26,69,62
+Study-Abroad Agents,Nepal,Kathmandu,710,360,365,566
+Study-Abroad Agents,Nepal,Butwal,184,44,74,94
+Study-Abroad Agents,Nepal,Pokhara,182,69,67,118
+Study-Abroad Agents,Nepal,Bharatpur,175,36,47,97
+Study-Abroad Agents,Nepal,Biratnagar,82,11,40,32
+Study-Abroad Agents,Egypt,Cairo,886,272,450,437
+Study-Abroad Agents,Egypt,Alexandria,172,35,80,71
+Study-Abroad Agents,Egypt,Mansoura,40,5,16,12
+Study-Abroad Agents,Kazakhstan,Almaty,395,140,221,226
+Study-Abroad Agents,Kazakhstan,Astana,207,65,123,120
+Study-Abroad Agents,Kazakhstan,Shymkent,80,14,33,34
+Study-Abroad Agents,Ghana,Accra,541,146,251,260
+Study-Abroad Agents,Ghana,Kumasi,110,24,55,36
+Study-Abroad Agents,Uzbekistan,Tashkent,396,84,195,195
+Study-Abroad Agents,Uzbekistan,Samarkand,90,18,37,39
+Study-Abroad Agents,Uzbekistan,Namangan,42,5,13,12
+Study-Abroad Agents,Uzbekistan,Bukhara,41,5,17,15
+Study-Abroad Agents,Uzbekistan,Fergana,41,4,18,12
+Study-Abroad Agents,Sri Lanka,Colombo,424,178,257,311
+Study-Abroad Agents,Sri Lanka,Kandy,144,28,75,74
+Study-Abroad Agents,Kenya,Nairobi,353,153,217,240
+Study-Abroad Agents,Kenya,Eldoret,88,21,43,52
+Study-Abroad Agents,Kenya,Mombasa,55,6,20,20
+Private & International Schools,Nigeria,Lagos,1110,228,263,360
+Private & International Schools,Nigeria,Abuja,641,154,199,244
+Private & International Schools,Nigeria,Port Harcourt,483,88,108,147
+Private & International Schools,Nigeria,Enugu,379,65,90,101
+Private & International Schools,Nigeria,Benin City,257,44,58,74
+Private & International Schools,Nigeria,Ibadan,236,37,66,65
+Private & International Schools,Nigeria,Kano,174,10,36,28
+Private & International Schools,Ghana,Accra,917,179,213,275
+Private & International Schools,Ghana,Kumasi,320,47,56,76
+Private & International Schools,Kenya,Nairobi,703,231,190,335
+Solar Distributors & Installers,Pakistan,Karachi,906,245,531,412
+Solar Distributors & Installers,Pakistan,Lahore,858,221,569,412
+Solar Distributors & Installers,Pakistan,Rawalpindi,398,58,208,137
+Solar Distributors & Installers,Pakistan,Islamabad,321,101,207,179
+Solar Distributors & Installers,Pakistan,Faisalabad,297,42,174,91
+Solar Distributors & Installers,Pakistan,Peshawar,287,34,155,71
+Solar Distributors & Installers,Pakistan,Multan,273,38,161,80
+Solar Distributors & Installers,Pakistan,Gujranwala,202,30,122,52
+Solar Distributors & Installers,Pakistan,Sialkot,121,11,71,29
+Solar Distributors & Installers,Pakistan,Hyderabad,107,17,53,32
+Solar Distributors & Installers,Pakistan,Quetta,78,4,29,8
+Solar Distributors & Installers,Nigeria,Abuja,366,85,216,193
+Solar Distributors & Installers,Nigeria,Lagos,359,96,246,196
+Solar Distributors & Installers,Nigeria,Port Harcourt,296,36,134,101
+Solar Distributors & Installers,Nigeria,Ibadan,245,33,118,87
+Solar Distributors & Installers,Nigeria,Enugu,207,17,53,42
+Solar Distributors & Installers,Nigeria,Kano,184,3,53,25
+Solar Distributors & Installers,Mexico,Ciudad de México,597,201,93,374
+Solar Distributors & Installers,Mexico,Guadalajara,254,62,57,154
+Solar Distributors & Installers,Mexico,Monterrey,225,59,52,161
+Solar Distributors & Installers,Iraq,Erbil,168,43,25,89
+Solar Distributors & Installers,Iraq,Baghdad,138,34,20,72
+Solar Distributors & Installers,Iraq,Sulaymaniyah,83,13,9,27
+Solar Distributors & Installers,Kenya,Nairobi,340,148,88,267
+Solar Distributors & Installers,Kenya,Mombasa,75,24,16,39
+Solar Distributors & Installers,Kenya,Kisumu,65,9,4,22
+Solar Distributors & Installers,Egypt,Cairo,377,108,53,193
+Solar Distributors & Installers,Egypt,Alexandria,51,10,4,20
+Solar Distributors & Installers,Saudi Arabia,Riyadh,203,71,43,139
+Solar Distributors & Installers,Saudi Arabia,Dammam,125,40,22,86
+Solar Distributors & Installers,Saudi Arabia,Jeddah,97,27,16,55
+Solar Distributors & Installers,Lebanon,Beirut,209,47,21,116
+Solar Distributors & Installers,Lebanon,Tripoli,60,13,7,23
+Solar Distributors & Installers,Lebanon,Sidon,45,6,5,14
+Solar Distributors & Installers,Ghana,Accra,190,57,31,113
+Solar Distributors & Installers,Ghana,Kumasi,44,4,0,19
+Solar Distributors & Installers,Uzbekistan,Tashkent,157,49,70,99
+CCTV & Security Dealers,Nigeria,Lagos,431,73,207,137
+CCTV & Security Dealers,Nigeria,Abuja,219,38,90,65
+CCTV & Security Dealers,Nigeria,Port Harcourt,58,15,23,17
+CCTV & Security Dealers,Nigeria,Ibadan,49,8,23,13
+CCTV & Security Dealers,Kenya,Nairobi,359,138,201,201
+CCTV & Security Dealers,Ghana,Accra,255,45,109,74
+CCTV & Security Dealers,Ghana,Kumasi,74,4,45,13
+Phone & Accessories Dealers,Nigeria,Lagos,914,73,473,157
+Phone & Accessories Dealers,Nigeria,Port Harcourt,338,10,169,33
+Phone & Accessories Dealers,Nigeria,Kano,132,5,65,18
+Phone & Accessories Dealers,Nigeria,Onitsha,130,2,60,8
+Phone & Accessories Dealers,Nigeria,Abuja,89,8,56,17
+Phone & Accessories Dealers,Nigeria,Ibadan,86,3,47,8
+Phone & Accessories Dealers,Kenya,Nairobi,398,54,207,120
+Phone & Accessories Dealers,Kenya,Mombasa,136,8,43,16
+Phone & Accessories Dealers,Ghana,Accra,370,26,158,51
+Phone & Accessories Dealers,Ghana,Kumasi,48,7,24,11
+Tiles & Sanitary Importers,Nigeria,Lagos,417,30,185,66
+Tiles & Sanitary Importers,Nigeria,Abuja,149,9,63,21
+Tiles & Sanitary Importers,Nigeria,Port Harcourt,79,1,21,9
+Tiles & Sanitary Importers,Nigeria,Kano,42,0,10,1
+Tiles & Sanitary Importers,Iraq,Baghdad,142,16,62,21
+Tiles & Sanitary Importers,Iraq,Erbil,59,9,31,20
+Furniture Importers & Showrooms,Iraq,Baghdad,181,8,91,20
+Furniture Importers & Showrooms,Iraq,Erbil,120,17,60,34
+Furniture Importers & Showrooms,Iraq,Sulaymaniyah,92,6,34,9
+Furniture Importers & Showrooms,Iraq,Basra,74,0,30,5
+Furniture Importers & Showrooms,Iraq,Najaf,64,2,24,3
+Furniture Importers & Showrooms,Iraq,Mosul,56,1,21,4
+Furniture Importers & Showrooms,Kazakhstan,Almaty,153,58,95,96
+Furniture Importers & Showrooms,Kazakhstan,Shymkent,121,15,56,30
+Furniture Importers & Showrooms,Kazakhstan,Astana,96,28,54,45
+Real Estate Agencies,Kazakhstan,Almaty,201,30,82,69
+Real Estate Agencies,Kazakhstan,Astana,124,25,61,42
+Real Estate Agencies,Uzbekistan,Tashkent,253,37,97,96
+Real Estate Agencies,Azerbaijan,Baku,200,42,113,79
+Freight Forwarders & Customs Brokers,UAE,Dubai,1898,941,773,1273
+Freight Forwarders & Customs Brokers,UAE,Abu Dhabi,272,91,97,124
+Freight Forwarders & Customs Brokers,UAE,Sharjah,93,31,22,43
+Freight Forwarders & Customs Brokers,Kazakhstan,Almaty,420,200,218,269
+Freight Forwarders & Customs Brokers,Kazakhstan,Astana,116,40,55,65
+Freight Forwarders & Customs Brokers,Georgia,Tbilisi,215,93,75,142
+Freight Forwarders & Customs Brokers,Georgia,Poti,44,19,15,28
+Freight Forwarders & Customs Brokers,Iraq,Erbil,117,55,78,81
+Freight Forwarders & Customs Brokers,Iraq,Baghdad,93,27,54,44
+Freight Forwarders & Customs Brokers,Iraq,Basra,44,13,14,21
+Pharma Distributors & Medical Suppliers,Nigeria,Lagos,1520,184,520,318
+Pharma Distributors & Medical Suppliers,Nigeria,Abuja,654,55,187,117
+Pharma Distributors & Medical Suppliers,Nigeria,Onitsha,239,10,76,27
+Pharma Distributors & Medical Suppliers,Nigeria,Kano,185,10,62,22
+Pharma Distributors & Medical Suppliers,Nigeria,Enugu,184,6,34,14
+Pharma Distributors & Medical Suppliers,Nigeria,Port Harcourt,152,16,68,25
+Pharma Distributors & Medical Suppliers,Nigeria,Ibadan,147,6,49,24
+Pharma Distributors & Medical Suppliers,Iraq,Baghdad,167,47,62,65
+Pharma Distributors & Medical Suppliers,Iraq,Erbil,115,40,42,62
