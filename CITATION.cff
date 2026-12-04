@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "B2B companies in emerging markets: counts by country and city (2026)"
+authors:
+  - name: "Caravan Leads"
+    website: "https://caravanleads.com"
+version: "1.0"
+date-released: 2026-12-04
+doi: 10.5281/zenodo.24837033
+license: CC-BY-4.0
+url: "https://caravanleads.com"
+repository-code: "https://github.com/caravanleads/emerging-markets-b2b-company-counts"
+keywords:
+  - B2B
+  - emerging markets
+  - market research
+  - importers
+  - distributors
+  - Middle East
+  - Africa
+  - Central Asia
