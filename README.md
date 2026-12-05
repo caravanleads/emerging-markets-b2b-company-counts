@@ -109,3 +109,5 @@ Caravan Leads (2026). *B2B companies in emerging markets: counts by country and 
 ## Full contact lists
 
 The company-level lists are available per country at [caravanleads.com](https://caravanleads.com), with a free sample before purchase. Each row in `companies_by_country.csv` links to its country page.
+
+Market maps, sales tips and free samples are posted on Telegram: [t.me/caravanleads](https://t.me/caravanleads).
