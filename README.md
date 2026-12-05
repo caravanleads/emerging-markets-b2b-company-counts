@@ -56,7 +56,7 @@ Share of companies in each full list that have WhatsApp or Telegram on record, p
 94,525 companies in 15 sectors and 36 countries, collected October–December 2026.
 
 **Does it include contact details?**  
-No. Only counts by sector, country and city. Company-level lists (phone, WhatsApp status, email, website, Google Maps link and collection date) are at https://caravanleads.com, with a free sample before purchase. One country of up to 300 companies starts at $99, and every purchase includes one free update after 3 months on request.
+No. Only counts by sector, country and city. Company-level lists (phone, WhatsApp status, email, website, Google Maps link and collection date) are at https://caravanleads.com, with a free sample before purchase. New customers can start with one country of up to 100 companies for $99 (offer until 31 December 2026), and every purchase includes one free update after 3 months on request.
 
 **How many car importers and dealers are there in Australia?**  
 Our 2026 count lists 4,502 in Australia, the largest country in this sector: 1,693 publish an email and 515 have WhatsApp or Telegram on record. Largest cities: Melbourne (1,897), Sydney (1,118), Brisbane (1,014). Full list with a free sample: https://caravanleads.com/car-importers-in-australia
