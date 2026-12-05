@@ -28,13 +28,35 @@ This dataset contains **counts only**. It has no company names, phone numbers, e
 | [Freight Forwarders & Customs Brokers](https://caravanleads.com/freight-forwarders-customs-brokers) | 3,384 | 4 | 1,533 | 1,431 | UAE (2,263) | [by country and city](sectors/freight-forwarders-customs-brokers.md) |
 | [Pharma Distributors & Medical Suppliers](https://caravanleads.com/pharma-distributors) | 3,441 | 2 | 386 | 1,120 | Nigeria (3,081) | [by country and city](sectors/pharma-distributors.md) |
 
+### Contact coverage and collection dates
+
+Share of companies in each full list that have WhatsApp or Telegram on record, publish an email, or have a website, and when the list was collected. The same figures are shown on each database page at caravanleads.com.
+
+| Sector | WhatsApp or Telegram | Email | Website | Collected |
+|---|---:|---:|---:|---|
+| [Car Importers & Dealers](https://caravanleads.com/car-importers) | 31% | 36% | 62% | 14 Oct – 1 Dec 2026 |
+| [Auto Parts, Tyres & Lubricants](https://caravanleads.com/auto-parts-tyres-lubricants) | 30% | 14% | 28% | 27–29 Nov 2026 |
+| [Car Rental Companies](https://caravanleads.com/car-rental-companies) | 65% | 38% | 56% | 28–30 Nov 2026 |
+| [Heavy Equipment Dealers & Rental](https://caravanleads.com/heavy-equipment-dealers) | 46% | 34% | 47% | 28 Nov – 2 Dec 2026 |
+| [Study-Abroad Agents](https://caravanleads.com/study-abroad-agents) | 54% | 30% | 54% | 27 Nov – 1 Dec 2026 |
+| [Private & International Schools](https://caravanleads.com/private-international-schools) | 25% | 21% | 33% | 28 Nov – 2 Dec 2026 |
+| [Solar Distributors & Installers](https://caravanleads.com/solar-distributors-installers) | 41% | 23% | 46% | 27–30 Nov 2026 |
+| [CCTV & Security Dealers](https://caravanleads.com/cctv-security-dealers) | 48% | 22% | 36% | 28–29 Nov 2026 |
+| [Phone & Accessories Dealers](https://caravanleads.com/phone-accessories-dealers) | 49% | 7% | 17% | 28 Nov – 3 Dec 2026 |
+| [Timber & Lumber Buyers](https://caravanleads.com/timber-lumber-buyers) | 38% | 23% | 38% | 19–21 Oct 2026 |
+| [Tiles & Sanitary Importers](https://caravanleads.com/tiles-sanitary-importers) | 41% | 7% | 14% | 28–29 Nov 2026 |
+| [Furniture Importers & Showrooms](https://caravanleads.com/furniture-importers-showrooms) | 49% | 14% | 26% | 28–29 Nov 2026 |
+| [Real Estate Agencies](https://caravanleads.com/real-estate-agencies) | 45% | 16% | 35% | 28–29 Nov 2026 |
+| [Freight Forwarders & Customs Brokers](https://caravanleads.com/freight-forwarders-customs-brokers) | 42% | 45% | 63% | 28 Nov – 2 Dec 2026 |
+| [Pharma Distributors & Medical Suppliers](https://caravanleads.com/pharma-distributors) | 33% | 11% | 20% | 28 Nov – 5 Dec 2026 |
+
 ## Quick answers
 
 **How many companies are in this dataset?**  
 94,525 companies in 15 sectors and 36 countries, collected October–December 2026.
 
 **Does it include contact details?**  
-No. Only counts by sector, country and city. Company-level lists (phone, WhatsApp status, email, website, Google Maps link and collection date) are at https://caravanleads.com, with a free sample before purchase.
+No. Only counts by sector, country and city. Company-level lists (phone, WhatsApp status, email, website, Google Maps link and collection date) are at https://caravanleads.com, with a free sample before purchase. One country of up to 300 companies starts at $99, and every purchase includes one free update after 3 months on request.
 
 **How many car importers and dealers are there in Australia?**  
 Our 2026 count lists 4,502 in Australia, the largest country in this sector: 1,693 publish an email and 515 have WhatsApp or Telegram on record. Largest cities: Melbourne (1,897), Sydney (1,118), Brisbane (1,014). Full list with a free sample: https://caravanleads.com/car-importers-in-australia
