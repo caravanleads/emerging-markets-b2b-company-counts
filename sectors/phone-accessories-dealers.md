@@ -1,6 +1,6 @@
 # Phone & Accessories Dealers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Wholesalers, shops and repair centres for phones and accessories in Nigeria, Kenya and Ghana.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28 Nov – 3 Dec 2026 by [Caravan Leads](https://caravanleads.com). Wholesalers, shops and repair centres for phones and accessories in Nigeria, Kenya and Ghana.
 
 **2,641 companies in 3 countries.** 2,628 have a phone number, 196 publish an email, 1,302 have WhatsApp or Telegram on record.
 

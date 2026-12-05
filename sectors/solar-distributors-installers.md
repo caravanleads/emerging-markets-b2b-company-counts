@@ -1,6 +1,6 @@
 # Solar Distributors & Installers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Suppliers, shops and installers of solar panels, inverters and batteries in the fastest-growing solar markets.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 27–30 Nov 2026 by [Caravan Leads](https://caravanleads.com). Suppliers, shops and installers of solar panels, inverters and batteries in the fastest-growing solar markets.
 
 **9,215 companies in 10 countries.** 9,074 have a phone number, 2,113 publish an email, 3,754 have WhatsApp or Telegram on record.
 

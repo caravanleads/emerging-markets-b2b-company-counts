@@ -1,6 +1,6 @@
 # Tiles & Sanitary Importers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Importers, wholesalers and showrooms of ceramic tiles and sanitary ware in Iraq and Nigeria.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28–29 Nov 2026 by [Caravan Leads](https://caravanleads.com). Importers, wholesalers and showrooms of ceramic tiles and sanitary ware in Iraq and Nigeria.
 
 **1,013 companies in 2 countries.** 996 have a phone number, 68 publish an email, 414 have WhatsApp or Telegram on record.
 

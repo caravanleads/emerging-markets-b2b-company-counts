@@ -1,6 +1,6 @@
 # Car Importers & Dealers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected October–December 2026 by [Caravan Leads](https://caravanleads.com). Used-car importers, dealers and auction buyers that bring cars from the US, Korea, Japan and China.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 14 Oct – 1 Dec 2026 by [Caravan Leads](https://caravanleads.com). Used-car importers, dealers and auction buyers that bring cars from the US, Korea, Japan and China.
 
 **24,078 companies in 21 countries.** 23,726 have a phone number, 8,654 publish an email, 7,516 have WhatsApp or Telegram on record.
 

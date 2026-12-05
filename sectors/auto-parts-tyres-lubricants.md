@@ -1,6 +1,6 @@
 # Auto Parts, Tyres & Lubricants: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Importers, wholesalers and stores of spare parts, tyres and engine oils — for brands looking for distributors.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 27–29 Nov 2026 by [Caravan Leads](https://caravanleads.com). Importers, wholesalers and stores of spare parts, tyres and engine oils — for brands looking for distributors.
 
 **11,400 companies in 11 countries.** 11,303 have a phone number, 1,620 publish an email, 3,411 have WhatsApp or Telegram on record.
 

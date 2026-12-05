@@ -1,6 +1,6 @@
 # Study-Abroad Agents: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Education agencies and consultants that send students to universities in the UK, Canada, USA, Australia and Europe.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 27 Nov – 1 Dec 2026 by [Caravan Leads](https://caravanleads.com). Education agencies and consultants that send students to universities in the UK, Canada, USA, Australia and Europe.
 
 **13,321 companies in 10 countries.** 13,159 have a phone number, 3,937 publish an email, 7,221 have WhatsApp or Telegram on record.
 

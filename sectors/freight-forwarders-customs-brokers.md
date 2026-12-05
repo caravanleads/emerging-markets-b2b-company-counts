@@ -1,6 +1,6 @@
 # Freight Forwarders & Customs Brokers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Freight forwarders, logistics companies and customs brokers in the UAE, Iraq, Kazakhstan and Georgia.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28 Nov – 2 Dec 2026 by [Caravan Leads](https://caravanleads.com). Freight forwarders, logistics companies and customs brokers in the UAE, Iraq, Kazakhstan and Georgia.
 
 **3,384 companies in 4 countries.** 3,340 have a phone number, 1,533 publish an email, 1,431 have WhatsApp or Telegram on record.
 

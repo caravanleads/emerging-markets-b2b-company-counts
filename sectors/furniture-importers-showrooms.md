@@ -1,6 +1,6 @@
 # Furniture Importers & Showrooms: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Furniture showrooms, importers and office & hotel furniture suppliers in Iraq and Kazakhstan.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28–29 Nov 2026 by [Caravan Leads](https://caravanleads.com). Furniture showrooms, importers and office & hotel furniture suppliers in Iraq and Kazakhstan.
 
 **957 companies in 2 countries.** 938 have a phone number, 135 publish an email, 465 have WhatsApp or Telegram on record.
 

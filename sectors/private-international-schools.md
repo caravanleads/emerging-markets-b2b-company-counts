@@ -1,6 +1,6 @@
 # Private & International Schools: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Private and international schools in Nigeria, Ghana and Kenya — for school software, publishers, suppliers and universities.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28 Nov – 2 Dec 2026 by [Caravan Leads](https://caravanleads.com). Private and international schools in Nigeria, Ghana and Kenya — for school software, publishers, suppliers and universities.
 
 **5,220 companies in 3 countries.** 5,164 have a phone number, 1,083 publish an email, 1,279 have WhatsApp or Telegram on record.
 

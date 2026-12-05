@@ -1,6 +1,6 @@
 # Car Rental Companies: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Car rental and chauffeur companies in Dubai, Tbilisi, Batumi, Baku and Yerevan — for booking platforms, rental software and fleet suppliers.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28–30 Nov 2026 by [Caravan Leads](https://caravanleads.com). Car rental and chauffeur companies in Dubai, Tbilisi, Batumi, Baku and Yerevan — for booking platforms, rental software and fleet suppliers.
 
 **2,104 companies in 4 countries.** 2,086 have a phone number, 798 publish an email, 1,369 have WhatsApp or Telegram on record.
 

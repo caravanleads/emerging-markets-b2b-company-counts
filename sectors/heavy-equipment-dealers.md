@@ -1,6 +1,6 @@
 # Heavy Equipment Dealers & Rental: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Dealers, rental fleets and parts suppliers of excavators, loaders and cranes in Saudi Arabia, the UAE and Iraq.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28 Nov – 2 Dec 2026 by [Caravan Leads](https://caravanleads.com). Dealers, rental fleets and parts suppliers of excavators, loaders and cranes in Saudi Arabia, the UAE and Iraq.
 
 **2,997 companies in 3 countries.** 2,978 have a phone number, 1,010 publish an email, 1,391 have WhatsApp or Telegram on record.
 

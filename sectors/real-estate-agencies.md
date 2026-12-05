@@ -1,6 +1,6 @@
 # Real Estate Agencies: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Real estate agencies and developers in Kazakhstan, Uzbekistan and Azerbaijan — the agents who sell property abroad to their clients.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28–29 Nov 2026 by [Caravan Leads](https://caravanleads.com). Real estate agencies and developers in Kazakhstan, Uzbekistan and Azerbaijan — the agents who sell property abroad to their clients.
 
 **857 companies in 3 countries.** 843 have a phone number, 140 publish an email, 389 have WhatsApp or Telegram on record.
 

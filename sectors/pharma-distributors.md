@@ -1,6 +1,6 @@
 # Pharma Distributors & Medical Suppliers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Pharmaceutical distributors, medical suppliers and pharmacies in Nigeria and Iraq.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28 Nov – 5 Dec 2026 by [Caravan Leads](https://caravanleads.com). Pharmaceutical distributors, medical suppliers and pharmacies in Nigeria and Iraq.
 
 **3,441 companies in 2 countries.** 3,405 have a phone number, 386 publish an email, 1,120 have WhatsApp or Telegram on record.
 

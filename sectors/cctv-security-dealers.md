@@ -1,6 +1,6 @@
 # CCTV & Security Dealers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected November 2026 by [Caravan Leads](https://caravanleads.com). Distributors, shops and installers of CCTV, alarms and access control in Nigeria, Kenya and Ghana.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 28–29 Nov 2026 by [Caravan Leads](https://caravanleads.com). Distributors, shops and installers of CCTV, alarms and access control in Nigeria, Kenya and Ghana.
 
 **1,533 companies in 3 countries.** 1,527 have a phone number, 337 publish an email, 737 have WhatsApp or Telegram on record.
 

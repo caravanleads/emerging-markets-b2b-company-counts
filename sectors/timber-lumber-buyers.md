@@ -1,6 +1,6 @@
 # Timber & Lumber Buyers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected October 2026 by [Caravan Leads](https://caravanleads.com). Furniture makers, joineries, timber yards and pallet makers that buy sawn timber in Turkey, the Gulf, North Africa and Central Asia.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 19–21 Oct 2026 by [Caravan Leads](https://caravanleads.com). Furniture makers, joineries, timber yards and pallet makers that buy sawn timber in Turkey, the Gulf, North Africa and Central Asia.
 
 **12,364 companies in 14 countries.** 12,232 have a phone number, 2,817 publish an email, 4,709 have WhatsApp or Telegram on record.
 
