@@ -8,6 +8,15 @@ How many importers, distributors, dealers, agents and service companies are list
 
 This dataset contains **counts only**. It has no company names, phone numbers, emails or other contact details.
 
+## Update, 12 December 2026
+
+The full Caravan Leads catalogue now lists **649,278 companies in 94 niche databases across 46 countries** (counts taken from the site data of 12 December 2026). The 15-sector table below is the earlier snapshot of 94,525 companies and stays as published, so older citations still match.
+
+- **United Arab Emirates:** 160,041 companies in 76 niches. City pages: [car importers in Dubai](https://caravanleads.com/car-importers-in-dubai), [auto parts in Dubai](https://caravanleads.com/auto-parts-tyres-lubricants-in-dubai), [car rental in Dubai](https://caravanleads.com/car-rental-companies-in-dubai), [heavy equipment in Dubai](https://caravanleads.com/heavy-equipment-dealers-in-dubai).
+- **Saudi Arabia:** 89,784 companies in 75 niches. City pages: [car importers in Riyadh](https://caravanleads.com/car-importers-in-riyadh), [auto parts in Riyadh](https://caravanleads.com/auto-parts-tyres-lubricants-in-riyadh), [car rental in Riyadh](https://caravanleads.com/car-rental-companies-in-riyadh).
+- **Same counts on Hugging Face:** [caravanleads/emerging-markets-b2b-company-counts](https://huggingface.co/datasets/caravanleads/emerging-markets-b2b-company-counts) (CC BY 4.0, counts only).
+- Pages exist in English, Arabic, Chinese and Turkish; the sitemap is at [caravanleads.com/sitemap.xml](https://caravanleads.com/sitemap.xml).
+
 ## Sectors at a glance
 
 | Sector | Companies | Countries | With email | With WhatsApp or Telegram | Largest country | Details |
