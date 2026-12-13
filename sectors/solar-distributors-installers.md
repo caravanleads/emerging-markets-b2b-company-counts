@@ -1,8 +1,8 @@
 # Solar Distributors & Installers: companies by country and city (2026)
 
-Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 27–30 Nov 2026 by [Caravan Leads](https://caravanleads.com). Suppliers, shops and installers of solar panels, inverters and batteries in the fastest-growing solar markets.
+Part of [B2B companies in emerging markets: counts by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts). Collected 27 Nov – 1 Dec 2026 by [Caravan Leads](https://caravanleads.com). Suppliers, shops and installers of solar panels, inverters and batteries in the fastest-growing solar markets.
 
-**9,215 companies in 10 countries.** 9,074 have a phone number, 2,113 publish an email, 3,754 have WhatsApp or Telegram on record.
+**10,824 companies in 16 countries.** 10,669 have a phone number, 2,865 publish an email, 5,784 have WhatsApp or Telegram on record.
 
 Counts only: this page has no company names or contact details. The full lists are at [https://caravanleads.com/solar-distributors-installers](https://caravanleads.com/solar-distributors-installers), with a free sample.
 
@@ -10,16 +10,22 @@ Counts only: this page has no company names or contact details. The full lists a
 
 | Country | Companies | With phone | With email | With WhatsApp or Telegram | Full list |
 |---|---:|---:|---:|---:|---|
-| Pakistan | 3,848 | 3,814 | 801 | 2,280 | [Pakistan page](https://caravanleads.com/solar-distributors-installers-in-pakistan) |
-| Nigeria | 1,658 | 1,640 | 270 | 821 | [Nigeria page](https://caravanleads.com/solar-distributors-installers-in-nigeria) |
-| Mexico | 1,076 | 1,048 | 322 | 202 | [Mexico page](https://caravanleads.com/solar-distributors-installers-in-mexico) |
-| Iraq | 578 | 553 | 106 | 66 | [Iraq page](https://caravanleads.com/solar-distributors-installers-in-iraq) |
-| Kenya | 480 | 477 | 181 | 108 | [Kenya page](https://caravanleads.com/solar-distributors-installers-in-kenya) |
-| Egypt | 428 | 416 | 118 | 57 | [Egypt page](https://caravanleads.com/solar-distributors-installers-in-egypt) |
-| Saudi Arabia | 425 | 416 | 138 | 81 | [Saudi Arabia page](https://caravanleads.com/solar-distributors-installers-in-saudi-arabia) |
-| Lebanon | 314 | 306 | 66 | 33 | [Lebanon page](https://caravanleads.com/solar-distributors-installers-in-lebanon) |
-| Ghana | 234 | 230 | 61 | 31 | [Ghana page](https://caravanleads.com/solar-distributors-installers-in-ghana) |
-| Uzbekistan | 174 | 174 | 50 | 75 | [Uzbekistan page](https://caravanleads.com/solar-distributors-installers-in-uzbekistan) |
+| Pakistan | 3,631 | 3,597 | 755 | 2,150 | [Pakistan page](https://caravanleads.com/solar-distributors-installers-in-pakistan) |
+| Nigeria | 1,558 | 1,542 | 249 | 923 | [Nigeria page](https://caravanleads.com/solar-distributors-installers-in-nigeria) |
+| South Africa | 1,173 | 1,157 | 624 | 600 | [South Africa page](https://caravanleads.com/solar-distributors-installers-in-south-africa) |
+| Mexico | 963 | 937 | 278 | 438 | [Mexico page](https://caravanleads.com/solar-distributors-installers-in-mexico) |
+| Iraq | 433 | 422 | 83 | 286 | [Iraq page](https://caravanleads.com/solar-distributors-installers-in-iraq) |
+| Kenya | 427 | 424 | 160 | 267 | [Kenya page](https://caravanleads.com/solar-distributors-installers-in-kenya) |
+| Philippines | 425 | 415 | 104 | 62 | [Philippines page](https://caravanleads.com/solar-distributors-installers-in-philippines) |
+| Egypt | 349 | 340 | 84 | 140 | [Egypt page](https://caravanleads.com/solar-distributors-installers-in-egypt) |
+| Saudi Arabia | 299 | 293 | 93 | 129 | [Saudi Arabia page](https://caravanleads.com/solar-distributors-installers-in-saudi-arabia) |
+| Bangladesh | 271 | 266 | 107 | 144 | [Bangladesh page](https://caravanleads.com/solar-distributors-installers-in-bangladesh) |
+| Uganda | 269 | 266 | 75 | 138 | [Uganda page](https://caravanleads.com/solar-distributors-installers-in-uganda) |
+| Jordan | 239 | 234 | 68 | 93 | [Jordan page](https://caravanleads.com/solar-distributors-installers-in-jordan) |
+| Lebanon | 238 | 232 | 45 | 131 | [Lebanon page](https://caravanleads.com/solar-distributors-installers-in-lebanon) |
+| Zambia | 231 | 229 | 52 | 131 | [Zambia page](https://caravanleads.com/solar-distributors-installers-in-zambia) |
+| Ghana | 190 | 187 | 49 | 92 | [Ghana page](https://caravanleads.com/solar-distributors-installers-in-ghana) |
+| Uzbekistan | 128 | 128 | 39 | 60 | [Uzbekistan page](https://caravanleads.com/solar-distributors-installers-in-uzbekistan) |
 
 ## By city
 
@@ -27,88 +33,127 @@ Counts only: this page has no company names or contact details. The full lists a
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Karachi | 906 | 245 | 531 | 412 |
-| Lahore | 858 | 221 | 569 | 412 |
-| Rawalpindi | 398 | 58 | 208 | 137 |
-| Islamabad | 321 | 101 | 207 | 179 |
-| Faisalabad | 297 | 42 | 174 | 91 |
-| Peshawar | 287 | 34 | 155 | 71 |
-| Multan | 273 | 38 | 161 | 80 |
-| Gujranwala | 202 | 30 | 122 | 52 |
-| Sialkot | 121 | 11 | 71 | 29 |
-| Hyderabad | 107 | 17 | 53 | 32 |
-| Quetta | 78 | 4 | 29 | 8 |
+| Karachi | 871 | 234 | 511 | 394 |
+| Lahore | 795 | 208 | 530 | 389 |
+| Rawalpindi | 372 | 51 | 191 | 125 |
+| Islamabad | 309 | 98 | 200 | 170 |
+| Faisalabad | 279 | 39 | 164 | 82 |
+| Multan | 266 | 38 | 157 | 79 |
+| Peshawar | 264 | 32 | 141 | 66 |
+| Gujranwala | 191 | 27 | 114 | 48 |
+| Sialkot | 117 | 10 | 70 | 28 |
+| Hyderabad | 93 | 15 | 44 | 28 |
+| Quetta | 74 | 3 | 28 | 6 |
 
 ### Nigeria
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Abuja | 366 | 85 | 216 | 193 |
-| Lagos | 359 | 96 | 246 | 196 |
-| Port Harcourt | 296 | 36 | 134 | 101 |
-| Ibadan | 245 | 33 | 118 | 87 |
-| Enugu | 207 | 17 | 53 | 42 |
-| Kano | 184 | 3 | 53 | 25 |
+| Lagos | 354 | 95 | 248 | 192 |
+| Abuja | 346 | 80 | 213 | 182 |
+| Port Harcourt | 262 | 27 | 141 | 83 |
+| Ibadan | 223 | 30 | 141 | 79 |
+| Enugu | 192 | 14 | 90 | 36 |
+| Kano | 180 | 3 | 89 | 25 |
+
+### South Africa
+
+| City | Companies | With email | With WhatsApp or Telegram | With website |
+|---|---:|---:|---:|---:|
+| Cape Town | 403 | 208 | 173 | 320 |
+| Johannesburg | 363 | 197 | 211 | 293 |
+| Pretoria | 221 | 130 | 139 | 181 |
+| Durban | 186 | 89 | 77 | 126 |
 
 ### Mexico
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Ciudad de México | 597 | 201 | 93 | 374 |
-| Guadalajara | 254 | 62 | 57 | 154 |
-| Monterrey | 225 | 59 | 52 | 161 |
+| Ciudad de México | 514 | 166 | 172 | 314 |
+| Guadalajara | 236 | 57 | 142 | 138 |
+| Monterrey | 213 | 55 | 124 | 152 |
 
 ### Iraq
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Erbil | 168 | 43 | 25 | 89 |
-| Baghdad | 138 | 34 | 20 | 72 |
-| Sulaymaniyah | 83 | 13 | 9 | 27 |
+| Baghdad | 120 | 30 | 81 | 60 |
+| Erbil | 113 | 34 | 77 | 69 |
 
 ### Kenya
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Nairobi | 340 | 148 | 88 | 267 |
-| Mombasa | 75 | 24 | 16 | 39 |
-| Kisumu | 65 | 9 | 4 | 22 |
+| Nairobi | 317 | 136 | 214 | 249 |
+| Mombasa | 57 | 18 | 30 | 28 |
+| Kisumu | 53 | 6 | 23 | 14 |
+
+### Philippines
+
+| City | Companies | With email | With WhatsApp or Telegram | With website |
+|---|---:|---:|---:|---:|
+| Manila | 155 | 56 | 24 | 86 |
+| Cebu City | 113 | 16 | 11 | 34 |
+| Davao City | 85 | 13 | 14 | 21 |
+| Quezon City | 72 | 19 | 13 | 28 |
 
 ### Egypt
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Cairo | 377 | 108 | 53 | 193 |
-| Alexandria | 51 | 10 | 4 | 20 |
+| Cairo | 309 | 79 | 129 | 143 |
+| Alexandria | 40 | 5 | 11 | 14 |
 
 ### Saudi Arabia
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Riyadh | 203 | 71 | 43 | 139 |
-| Dammam | 125 | 40 | 22 | 86 |
-| Jeddah | 97 | 27 | 16 | 55 |
+| Riyadh | 152 | 51 | 71 | 99 |
+| Dammam | 78 | 26 | 32 | 50 |
+| Jeddah | 69 | 16 | 26 | 33 |
+
+### Bangladesh
+
+| City | Companies | With email | With WhatsApp or Telegram | With website |
+|---|---:|---:|---:|---:|
+| Dhaka | 232 | 97 | 124 | 133 |
+
+### Uganda
+
+| City | Companies | With email | With WhatsApp or Telegram | With website |
+|---|---:|---:|---:|---:|
+| Kampala | 269 | 75 | 138 | 118 |
+
+### Jordan
+
+| City | Companies | With email | With WhatsApp or Telegram | With website |
+|---|---:|---:|---:|---:|
+| Amman | 204 | 66 | 80 | 100 |
 
 ### Lebanon
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Beirut | 209 | 47 | 21 | 116 |
-| Tripoli | 60 | 13 | 7 | 23 |
-| Sidon | 45 | 6 | 5 | 14 |
+| Beirut | 156 | 32 | 77 | 79 |
+| Tripoli | 49 | 10 | 34 | 17 |
+
+### Zambia
+
+| City | Companies | With email | With WhatsApp or Telegram | With website |
+|---|---:|---:|---:|---:|
+| Lusaka | 197 | 44 | 117 | 82 |
 
 ### Ghana
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Accra | 190 | 57 | 31 | 113 |
-| Kumasi | 44 | 4 | 0 | 19 |
+| Accra | 160 | 45 | 82 | 92 |
 
 ### Uzbekistan
 
 | City | Companies | With email | With WhatsApp or Telegram | With website |
 |---|---:|---:|---:|---:|
-| Tashkent | 157 | 49 | 70 | 99 |
+| Tashkent | 117 | 39 | 56 | 75 |
 
 ## How the counts were made
 
